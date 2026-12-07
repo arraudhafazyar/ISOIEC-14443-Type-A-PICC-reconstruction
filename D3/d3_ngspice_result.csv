@@ -1,0 +1,10 @@
+bagian,frame,status,data,hasil,kedalaman_pct
+RX,REQA,short frame,[38],LULUS,-
+RX,ANTICOLL,ok,"[147, 32]",LULUS,-
+RX,SELECT,ok,"[147, 112, 4, 162, 179, 196, 209, 47, 96]",LULUS,-
+TX medan lemah,ATQA,ok,"[4, 0]",LULUS,52.4
+TX medan lemah,UID+BCC,ok,"[4, 162, 179, 196, 209]",LULUS,52.3
+TX medan lemah,SAK+CRC,ok,"[8, 182, 221]",LULUS,52.2
+TX medan kuat,ATQA,SOF bukan D,None,GAGAL,4.5
+TX medan kuat,UID+BCC,SOF bukan D,None,GAGAL,4.9
+TX medan kuat,SAK+CRC,SOF bukan D,None,GAGAL,4.7

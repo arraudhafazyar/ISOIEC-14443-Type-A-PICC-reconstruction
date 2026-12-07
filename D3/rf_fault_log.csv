@@ -1,0 +1,15 @@
+fault_id,kartu,injeksi,prediksi,hasil,ditangkap_oleh,status,tier
+FL-01,A2,jitter reader 200 ns,tetap lulus (jendela simbol +-32 siklus = +-2.4 us),percakapan LULUS,-,TIDAK BERDAMPAK,MODEL
+FL-02,A2,jitter reader 500 ns,tetap lulus,percakapan LULUS,-,TIDAK BERDAMPAK,MODEL
+FL-03,A2,threshold 0.15,pause menyempit; mungkin ditolak cek lebar pause RTL,percakapan LULUS,-,TIDAK BERDAMPAK,MODEL
+FL-04,A2,threshold 0.85,pause melebar; mungkin masih lulus,percakapan LULUS,-,TIDAK BERDAMPAK,MODEL
+FL-05,A2,noise 30%,edge palsu mulai muncul,GAGAL di REQA: analog: edge di TP4 hilang/palsu,RTL RX / oracle,TERTANGKAP,MODEL
+FL-06,A1/A2,polaritas RX terbalik,GAGAL: lebar 'pause' sekitar 7 us ditolak RTL,GAGAL di REQA: RTL RX: lebar pause tidak sah (98 siklus) (simbol #0),RTL RX (cek lebar pause),TERTANGKAP,MODEL
+FL-07,A1,"detuning C+20%, medan lemah",mungkin gagal karena amplitudo turun ke 31%,percakapan LULUS,-,TIDAK BERDAMPAK,MODEL
+FL-08,A3,TX enable dibalik,kartu diam -> reader timeout; saklar tidak pernah ON,GAGAL di REQA: TX/reader: tidak ada balasan (timeout),reader (timeout),TERTANGKAP,MODEL
+FL-09,A3,polaritas Manchester terbalik,reader menolak frame (simbol/paritas),GAGAL di REQA: TX/reader: paritas salah di byte 0,reader + oracle,TERTANGKAP,MODEL
+FL-10,A3,reset di tengah transmisi,frame terpotong -> reader menolak; saklar OFF setelah reset,GAGAL di REQA: TX/reader: panjang 8 bit tidak sah,reader + oracle,TERTANGKAP,MODEL
+FL-11,A3,noise reader 20%,mungkin masih lulus,GAGAL di REQA: TX/reader: panjang 1 bit tidak sah,reader,TERTANGKAP,MODEL
+FL-12,A4,kalibrasi alat kedaluwarsa,ditolak pengecek metadata,D3-S01: kalibrasi osiloskop (contoh) kedaluwarsa,pengecek metadata,TERTANGKAP,MODEL
+FL-13,A4,timestamp dua log berbeda 4 s,ditolak pengecek metadata,D3-S00: selisih timestamp 4.0 s > 1.0 s,pengecek metadata,TERTANGKAP,MODEL
+FL-14,A1,pull-up comparator 5 V,"data benar, tapi pin FPGA kelebihan tegangan",5.0 V > 3.6 V,cek level IO (afe_boundary_model),TERTANGKAP,MODEL

@@ -1,0 +1,10 @@
+case_id,variable,v_ind_pk,k_threshold,noise_rel,phase_deg,n_pause,missed,false_edges,delay_fall_ns,delay_rise_ns,pause_width_us,first_changed_edge,v_steady,tier
+RX-00,baseline,2.5,0.5,0.0,0,7,0,0,372.9,129.1,2.256,-,2.207,MODEL
+RX-01,threshold 0.3,2.5,0.3,0.0,0,7,0,0,542.6,88.5,2.046,"edge #1 (turun), geser +170 ns",2.207,MODEL
+RX-02,threshold 0.7,2.5,0.7,0.0,0,7,0,0,251.3,184.4,2.433,"edge #1 (turun), geser -122 ns",2.207,MODEL
+RX-03,noise 2%,2.5,0.5,0.02,0,7,0,0,375.1,130.1,2.255,tidak ada,2.184,MODEL
+RX-04,noise 10%,2.5,0.5,0.1,0,7,0,0,435.1,124.8,2.19,"edge #1 (turun), geser +88 ns",2.094,MODEL
+RX-05,fase 90 derajat,2.5,0.5,0.0,90,7,0,0,373.5,114.3,2.241,"edge #1 (turun), geser +18 ns",2.207,MODEL
+RX-06,fase 180 derajat,2.5,0.5,0.0,180,7,0,0,373.5,123.8,2.25,"edge #1 (turun), geser +37 ns",2.207,MODEL
+RX-07,medan lemah (tanpa clipping),0.2,0.5,0.0,0,7,0,0,369.3,497.8,2.629,"edge #2 (naik), geser +369 ns",1.959,MODEL
+RX-08,medan kuat (clipping),12.7,0.5,0.0,0,7,0,0,372.9,129.1,2.256,tidak ada,2.207,MODEL

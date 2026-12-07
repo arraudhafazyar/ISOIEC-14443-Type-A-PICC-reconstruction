@@ -1,0 +1,22 @@
+case_id,kasus,frame,balasan,fdt_nominal_us,fdt_di_antena_us,error_fdt_ns,fdt_dalam_batas_0p5us,delay_rx_analog_ns,delay_rtl_sync_ns,delay_gate_ns,delay_antena_50pct_ns,status_reader,balasan_terbaca,tier
+T00,"normal, tanpa kompensasi FDT",REQA,04 00,86.431,86.948,517.2,False,110.6,147.5,15.0,244.1,ok,True,MODEL
+T00,"normal, tanpa kompensasi FDT",ANTICOLL,04 A2 B3 C4 D1,86.431,86.948,517.2,False,110.6,147.5,15.0,244.1,ok,True,MODEL
+T00,"normal, tanpa kompensasi FDT",SELECT,08 B6 DD,91.15,91.668,517.2,False,110.6,147.5,15.0,244.1,ok,True,MODEL
+T01,"normal, kompensasi FDT 7 siklus",REQA,04 00,86.431,86.432,1.0,True,110.6,147.5,15.0,244.1,ok,True,MODEL
+T01,"normal, kompensasi FDT 7 siklus",ANTICOLL,04 A2 B3 C4 D1,86.431,86.432,1.0,True,110.6,147.5,15.0,244.1,ok,True,MODEL
+T01,"normal, kompensasi FDT 7 siklus",SELECT,08 B6 DD,91.15,91.151,1.0,True,110.6,147.5,15.0,244.1,ok,True,MODEL
+T02,noise reader 5%,REQA,04 00,86.431,86.432,1.0,True,110.6,147.5,15.0,244.1,ok,True,MODEL
+T02,noise reader 5%,ANTICOLL,04 A2 B3 C4 D1,86.431,86.432,1.0,True,110.6,147.5,15.0,244.1,ok,True,MODEL
+T02,noise reader 5%,SELECT,08 B6 DD,91.15,91.151,1.0,True,110.6,147.5,15.0,244.1,ok,True,MODEL
+T03,noise reader 20%,REQA,04 00,86.431,86.432,1.0,True,110.6,147.5,15.0,244.1,panjang 1 bit tidak sah,False,MODEL
+T03,noise reader 20%,ANTICOLL,04 A2 B3 C4 D1,86.431,86.432,1.0,True,110.6,147.5,15.0,244.1,panjang 1 bit tidak sah,False,MODEL
+T03,noise reader 20%,SELECT,08 B6 DD,91.15,91.151,1.0,True,110.6,147.5,15.0,244.1,ok,True,MODEL
+T04,FAULT: TX enable dibalik (AND + pull-down),REQA,04 00,86.431,-,-,-,-,-,-,-,tidak ada balasan (timeout),False,MODEL
+T04,FAULT: TX enable dibalik (AND + pull-down),ANTICOLL,04 A2 B3 C4 D1,86.431,-,-,-,-,-,-,-,tidak ada balasan (timeout),False,MODEL
+T04,FAULT: TX enable dibalik (AND + pull-down),SELECT,08 B6 DD,91.15,-,-,-,-,-,-,-,tidak ada balasan (timeout),False,MODEL
+T05,FAULT: polaritas TX (Manchester) terbalik,REQA,04 00,86.431,86.432,1.0,True,110.6,147.5,15.0,244.1,paritas salah di byte 0,False,MODEL
+T05,FAULT: polaritas TX (Manchester) terbalik,ANTICOLL,04 A2 B3 C4 D1,86.431,86.432,1.0,True,110.6,147.5,15.0,244.1,paritas salah di byte 0,False,MODEL
+T05,FAULT: polaritas TX (Manchester) terbalik,SELECT,08 B6 DD,91.15,91.151,1.0,True,110.6,147.5,15.0,244.1,paritas salah di byte 0,False,MODEL
+T06,FAULT: reset di tengah transmisi,REQA,04 00,86.431,86.432,1.0,True,110.6,147.5,15.0,244.1,panjang 8 bit tidak sah,False,MODEL
+T06,FAULT: reset di tengah transmisi,ANTICOLL,04 A2 B3 C4 D1,86.431,86.432,1.0,True,110.6,147.5,15.0,244.1,panjang 21 bit tidak sah,False,MODEL
+T06,FAULT: reset di tengah transmisi,SELECT,08 B6 DD,91.15,91.151,1.0,True,110.6,147.5,15.0,244.1,panjang 12 bit tidak sah,False,MODEL

@@ -1,0 +1,32 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ===== OS / editor =====
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
+
+# ===== Arsip dan bahan kursus (jangan diupload ulang) =====
+*.zip
+*.docx
+*.pdf
+
+# ===== ngspice: file mentah besar (bisa dibuat ulang dengan ngspice -b *.cir) =====
+# Ringkasan hasil tetap ikut: hasil_*.txt (log), *_compare.csv, *_result.csv
+*.raw
+d3_rx_out.txt
+d3_tx_weak.txt
+d3_tx_strong.txt
+a2_sel00.txt
+a2_rx0*.txt
+a3_tx0*.txt
+ac_*.txt
+tran_vind_*.txt

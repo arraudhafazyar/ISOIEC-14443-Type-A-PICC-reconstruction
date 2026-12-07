@@ -1,0 +1,76 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * d3_rx_link.cir - d3 rx: tiga frame reader berurutan lewat rantai analog a1/a2 (model, tanpa hardware)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+env                                          1
+in                                           0
+n1                                -1.65806e-24
+ant                               -1.65806e-24
+vcp                                        2.5
+vcn                                       -2.5
+antn                              -1.65806e-24
+det                                1.16853e-20
+buf                                1.16853e-20
+filt                               1.16853e-20
+out                                          0
+fb                                           0
+bcmp#branch                                  0
+bind#branch                       -3.89216e-25
+lcoil#branch                       3.89216e-25
+ebuf#branch                                  0
+vnz#branch                         3.89511e-25
+vcn#branch                         2.50248e-09
+vcp#branch                        -2.50248e-09
+venv#branch                                  0
+
+
+No. of Data Rows : 9464
+vst                 =  2.54513e+00 from=  8.00000e-06 to=  9.50000e-06
+Reset re-loads circuit * d3_rx_link.cir - d3 rx: tiga frame reader berurutan lewat rantai analog a1/a2 (model, tanpa hardware)
+
+Circuit: * d3_rx_link.cir - d3 rx: tiga frame reader berurutan lewat rantai analog a1/a2 (model, tanpa hardware)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+env                                          1
+in                                           0
+n1                                -1.65806e-24
+ant                               -1.65806e-24
+vcp                                        2.5
+vcn                                       -2.5
+antn                              -1.65806e-24
+det                                1.16853e-20
+buf                                1.16853e-20
+filt                               1.16853e-20
+out                                          0
+fb                                           0
+bcmp#branch                                  0
+bind#branch                       -3.89216e-25
+lcoil#branch                       3.89216e-25
+ebuf#branch                                  0
+vnz#branch                         3.89511e-25
+vcn#branch                         2.50248e-09
+vcp#branch                        -2.50248e-09
+venv#branch                                  0
+
+ Reference value :  1.45553e-05 Reference value :  3.99903e-05 Reference value :  6.56303e-05 Reference value :  9.14035e-05 Reference value :  1.15960e-04 Reference value :  1.36090e-04 Reference value :  1.55280e-04 Reference value :  1.79675e-04 Reference value :  2.02335e-04 Reference value :  2.27526e-04 Reference value :  2.49863e-04 Reference value :  2.73119e-04 Reference value :  2.87211e-04 Reference value :  3.04145e-04 Reference value :  3.27960e-04 Reference value :  3.53426e-04 Reference value :  3.78479e-04 Reference value :  4.02372e-04 Reference value :  4.23427e-04 Reference value :  4.40536e-04 Reference value :  4.64296e-04 Reference value :  4.87310e-04 Reference value :  5.11519e-04 Reference value :  5.33070e-04 Reference value :  5.56927e-04 Reference value :  5.78134e-04 Reference value :  5.91425e-04 Reference value :  6.09285e-04 Reference value :  6.31796e-04 Reference value :  6.52090e-04 Reference value :  6.68059e-04 Reference value :  6.80740e-04 Reference value :  6.96925e-04 Reference value :  7.15495e-04 Reference value :  7.26000e-04 Reference value :  7.39354e-04 Reference value :  7.56470e-04 Reference value :  7.72379e-04 Reference value :  7.93684e-04 Reference value :  8.17394e-04 Reference value :  8.40142e-04 Reference value :  8.61646e-04 Reference value :  8.84712e-04 Reference value :  9.04165e-04 Reference value :  9.25646e-04 Reference value :  9.46892e-04 Reference value :  9.67377e-04 Reference value :  9.84350e-04 Reference value :  1.00570e-03 Reference value :  1.02233e-03 Reference value :  1.03373e-03 Reference value :  1.04931e-03 Reference value :  1.06752e-03 Reference value :  1.09115e-03 Reference value :  1.10909e-03 Reference value :  1.12633e-03 Reference value :  1.14496e-03 Reference value :  1.16482e-03 Reference value :  1.17837e-03 Reference value :  1.19483e-03 Reference value :  1.20678e-03 Reference value :  1.22421e-03 Reference value :  1.24184e-03 Reference value :  1.25399e-03 Reference value :  1.27103e-03 Reference value :  1.28914e-03 Reference value :  1.31317e-03 Reference value :  1.32853e-03 Reference value :  1.34783e-03 Reference value :  1.37064e-03 Reference value :  1.39219e-03 Reference value :  1.41382e-03 Reference value :  1.43640e-03 Reference value :  1.45773e-03 Reference value :  1.47687e-03 Reference value :  1.49764e-03 Reference value :  1.51193e-03 Reference value :  1.53477e-03
+No. of Data Rows : 1546852
+ngspice-47 done

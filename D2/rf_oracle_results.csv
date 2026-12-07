@@ -1,0 +1,15 @@
+test_id,deskripsi,harapan,hasil,sesuai,detail,tier
+OR-01,CRC-A golden 93 70 04 A2 B3 C4 D1,PASS,PASS,True,CRC 2F 60,MODEL
+OR-02,CRC-A golden 50 00,PASS,PASS,True,CRC 57 CD,MODEL
+OR-03,CRC-A golden 30 04,PASS,PASS,True,CRC 26 EE,MODEL
+OR-04,REQA lewat model RX (baseline),PASS,PASS,True,short frame [38],MODEL
+OR-05,SELECT+CRC lewat model RX,PASS,PASS,True,"ok [147, 112, 4, 162, 179, 196, 209, 47, 96]",MODEL
+OR-06,"SELECT, threshold 0.3",PASS,PASS,True,"ok [147, 112, 4, 162, 179, 196, 209, 47, 96]",MODEL
+OR-07,"SELECT, noise 10%",PASS,PASS,True,"ok [147, 112, 4, 162, 179, 196, 209, 47, 96]",MODEL
+OR-08,CACAT: 1 bit dibalik,DETECTED,DETECTED,True,paritas salah di byte 2,MODEL
+OR-09,CACAT: satu pause hilang,DETECTED,DETECTED,True,panjang 5 bit tidak sah,MODEL
+OR-10,ATQA 04 00 Manchester,PASS,PASS,True,ok,MODEL
+OR-11,CACAT: polaritas TX terbalik,DETECTED,DETECTED,True,"simbol tidak sah (1, 1)",MODEL
+OR-12,metadata bersih,PASS,PASS,True,ok,MODEL
+OR-13,CACAT: kalibrasi kedaluwarsa,DETECTED,DETECTED,True,RF-09: kalibrasi osiloskop (contoh) kedaluwarsa,MODEL
+OR-14,CACAT: timestamp/jam tidak cocok,DETECTED,DETECTED,True,RF-08: selisih timestamp 5.0 s > 1.0 s; RF-08: sumber jam berbeda,MODEL

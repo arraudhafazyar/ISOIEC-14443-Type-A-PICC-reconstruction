@@ -1,0 +1,110 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * a1_antenna_d2.cir - a1-d2 antena + matching + clamp (model, tanpa hardware)
+
+=== 1) AC sweep: satu variabel = Rp ===
+Reset re-loads circuit * a1_antenna_d2.cir - a1-d2 antena + matching + clamp (model, tanpa hardware)
+
+Circuit: * a1_antenna_d2.cir - a1-d2 antena + matching + clamp (model, tanpa hardware)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 7001
+Reset re-loads circuit * a1_antenna_d2.cir - a1-d2 antena + matching + clamp (model, tanpa hardware)
+
+Circuit: * a1_antenna_d2.cir - a1-d2 antena + matching + clamp (model, tanpa hardware)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 7001
+Reset re-loads circuit * a1_antenna_d2.cir - a1-d2 antena + matching + clamp (model, tanpa hardware)
+
+Circuit: * a1_antenna_d2.cir - a1-d2 antena + matching + clamp (model, tanpa hardware)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 7001
+Reset re-loads circuit * a1_antenna_d2.cir - a1-d2 antena + matching + clamp (model, tanpa hardware)
+
+Circuit: * a1_antenna_d2.cir - a1-d2 antena + matching + clamp (model, tanpa hardware)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 7001
+=== 2) Fault C +20% (Ctotal 68.9p -> 82.68p), Rp 4090 ===
+Reset re-loads circuit * a1_antenna_d2.cir - a1-d2 antena + matching + clamp (model, tanpa hardware)
+
+Circuit: * a1_antenna_d2.cir - a1-d2 antena + matching + clamp (model, tanpa hardware)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 7001
+=== 3) Transient dengan clamp, medan rendah (Vind 2.5 Vpk) ===
+Reset re-loads circuit * a1_antenna_d2.cir - a1-d2 antena + matching + clamp (model, tanpa hardware)
+
+Circuit: * a1_antenna_d2.cir - a1-d2 antena + matching + clamp (model, tanpa hardware)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+in                                           0
+n1                                -1.76006e-24
+ant                               -1.76006e-24
+vp                                         2.5
+vn                                        -2.5
+lcoil#branch                        4.1316e-25
+vn#branch                          2.50248e-09
+vp#branch                         -2.50248e-09
+vind#branch                        -4.1316e-25
+
+ Reference value :  2.71854e-06 Reference value :  1.32755e-05 Reference value :  2.36553e-05
+No. of Data Rows : 150010
+vant_max            =  3.27073e+00 at=  2.19337e-05
+iclamp_pos          =  2.72165e-02 at=  1.89101e-05
+=== 4) Transient dengan clamp, medan tinggi (Vind 12.7 Vpk) ===
+Reset re-loads circuit * a1_antenna_d2.cir - a1-d2 antena + matching + clamp (model, tanpa hardware)
+
+Circuit: * a1_antenna_d2.cir - a1-d2 antena + matching + clamp (model, tanpa hardware)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+in                                           0
+n1                                -1.76006e-24
+ant                               -1.76006e-24
+vp                                         2.5
+vn                                        -2.5
+lcoil#branch                        4.1316e-25
+vn#branch                          2.50248e-09
+vp#branch                         -2.50248e-09
+vind#branch                        -4.1316e-25
+
+ Reference value :  0.00000e+00 Reference value :  1.02341e-05 Reference value :  2.03989e-05
+No. of Data Rows : 150012
+vant_max            =  3.35517e+00 at=  2.54759e-05
+iclamp_pos          =  8.22215e-02 at=  2.54759e-05
+ngspice-47 done

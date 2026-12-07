@@ -1,0 +1,79 @@
+* a1_antenna_d2.cir - A1-D2 antena + matching + clamp (MODEL, tanpa hardware)
+* Jalankan dari folder yang sama dengan d2_a1_calc.py:
+*   ngspice -b a1_antenna_d2.cir
+* Lalu: python3 d2_a1_calc.py   (membandingkan hasil ngspice dengan model Python)
+*
+* Nilai spesifikasi D1 (tidak diubah): L=2u, Cpar=8p, Ctune=60.9p, target f0=13.56 MHz.
+* Tambahan D2: Rs coil 4.26 ohm (Q coil 40, referensi NXP > 30), Rp 4090 ohm (loaded Q 15).
+* Clamp: dioda generik ke referensi +-2.5 V (clamp sekitar +-3.3 V). Bukan model vendor BAS216.
+
+.param Lval=2u Rsval=4.26 Ctval=60.9p Cpval=8p Rpval=4090 Vpk=2.5
+
+* Tegangan induksi dari medan reader (sumber seri dengan coil)
+Vind in 0 DC 0 AC 1 SIN(0 {Vpk} 13.56Meg)
+Rcoil in n1 {Rsval}
+Lcoil n1 ant {Lval}
+Ctune ant 0 {Ctval}
+Cpar  ant 0 {Cpval}
+Rload ant 0 {Rpval}
+
+* Clamp simetris (TP2)
+Dp ant vp DCL
+Vp vp 0 DC 2.5
+Dn vn ant DCL
+Vn vn 0 DC -2.5
+.model DCL D(IS=2.5n N=1.8 RS=0.6 CJO=0)
+
+.control
+set wr_singlescale
+set wr_vecnames
+option numdgt=7
+
+echo "=== 1) AC sweep: satu variabel = Rp ==="
+alterparam Rpval=1e12
+reset
+ac lin 7001 10Meg 17Meg
+wrdata ac_1_rp_open.txt vm(ant)
+
+alterparam Rpval=10k
+reset
+ac lin 7001 10Meg 17Meg
+wrdata ac_2_rp_10k.txt vm(ant)
+
+alterparam Rpval=4090
+reset
+ac lin 7001 10Meg 17Meg
+wrdata ac_3_rp_4090.txt vm(ant)
+
+alterparam Rpval=2k
+reset
+ac lin 7001 10Meg 17Meg
+wrdata ac_4_rp_2k.txt vm(ant)
+
+echo "=== 2) Fault C +20% (Ctotal 68.9p -> 82.68p), Rp 4090 ==="
+alterparam Rpval=4090
+alterparam Ctval=74.68p
+reset
+ac lin 7001 10Meg 17Meg
+wrdata ac_5_fault_c120.txt vm(ant)
+
+echo "=== 3) Transient dengan clamp, medan rendah (Vind 2.5 Vpk) ==="
+alterparam Ctval=60.9p
+alterparam Vpk=2.5
+reset
+tran 0.2n 30u 0 0.2n
+meas tran vant_max MAX v(ant) from=15u to=30u
+meas tran iclamp_pos MAX i(Vp) from=15u to=30u
+wrdata tran_vind_2p5.txt v(ant) i(Vp)
+
+echo "=== 4) Transient dengan clamp, medan tinggi (Vind 12.7 Vpk) ==="
+alterparam Vpk=12.7
+reset
+tran 0.2n 30u 0 0.2n
+meas tran vant_max MAX v(ant) from=15u to=30u
+meas tran iclamp_pos MAX i(Vp) from=15u to=30u
+wrdata tran_vind_12p7.txt v(ant) i(Vp)
+
+quit
+.endc
+.end

@@ -1,0 +1,185 @@
+* a2_rx_chain.cir - A2-D2 rantai RX di ngspice (MODEL, tanpa hardware)
+* Jalankan: ngspice -b a2_rx_chain.cir   lalu: python d2_ngspice_check.py
+* Spesifikasi: Q 15, clamp 3.3 V, pause 2.5 us, tau detektor 0.3 us, threshold relatif k x level stabil,
+* hysteresis 5%, polaritas out: 3.3 V = carrier ada, 0 V = pause. Dioda/op-amp/comparator = model generik.
+* Stimulus: REQA 0x26 (W01). Frame mulai di t = 10 us.
+.param Vpk=2.5 ph=0 nz=0 vth=1 hy=0.05
+Venv env 0 PWL(0.0000e+00 1 1.0000e-05 1 1.0010e-05 0 1.2500e-05 0 1.2510e-05 1 
++ 1.9440e-05 1 1.9450e-05 0 2.1940e-05 0 2.1950e-05 1 3.3599e-05 1 3.3609e-05 0 
++ 3.6099e-05 0 3.6109e-05 1 4.3038e-05 1 4.3048e-05 0 4.5538e-05 0 4.5548e-05 1 
++ 5.7198e-05 1 5.7208e-05 0 5.9698e-05 0 5.9708e-05 1 7.1357e-05 1 7.1367e-05 0 
++ 7.3857e-05 0 7.3867e-05 1 8.5516e-05 1 8.5526e-05 0 8.8016e-05 0 8.8026e-05 1 
++ 1.0940e-04 1)
+* --- antena (A1-D2, tidak diubah): Rs 4.26, L 2u, Ctot 68.9p, beban total 4.09k ---
+Bind in 0 V = {Vpk}*v(env)*sin(2*3.14159265*13.56e6*time + {ph})
+Rcoil in n1 4.26
+Lcoil n1 ant 2u
+Ctune ant 0 60.9p
+Cpar  ant 0 8p
+* Beban total 4.09k = resistor peredam 5.62k || beban AC detektor (sekitar 15k, = Rdet/2)
+Rdamp ant 0 5.62k
+* --- clamp +-3.3 V (A1-D2) ---
+Dcp ant vcp DCL
+Vcp vcp 0 DC 2.5
+Dcn vcn ant DCL
+Vcn vcn 0 DC -2.5
+.model DCL D(IS=2.5n N=1.8 RS=0.6 CJO=0)
+* --- noise (opsional) di depan detektor ---
+Vnz ant antn DC 0 TRNOISE({nz} 5n 0 0)
+* --- detektor: dioda (generik, mewakili BAS216) + RC 0.3 us (A2-D1) ---
+Ddet antn det DDET
+Cdet det 0 10p
+Rdet det 0 30k
+.model DDET D(IS=5n N=1.9 RS=1 CJO=0)
+* --- buffer op-amp (mewakili OPA4354) + filter 10k/10p = 100 ns (OpenPICC R16/C6) ---
+Ebuf buf 0 det 0 1
+Rf buf filt 10k
+Cf filt 0 10p
+* --- comparator dengan hysteresis (mewakili LM211 + pull-up 3.3 V) ---
+* out = rx_pause_n: 3.3 V = carrier ada, 0 V = pause
+Bcmp out 0 V = 1.65 + 1.65*tanh((v(filt) - {vth} + {hy}*(v(fb)/3.3 - 0.5))/0.002)
+Rfb out fb 100
+Cfb fb 0 10p
+
+.control
+set wr_singlescale
+set wr_vecnames
+option numdgt=7
+
+echo "=== rx00: k=0.5 Vpk=2.5 noise=0 fase=0 ==="
+alterparam Vpk=2.5
+alterparam nz=0
+alterparam ph=0
+reset
+tran 5n 9.5u 0 5n
+meas tran vst_rx00 AVG v(filt) from=8u to=9.5u
+let vthv = 0.5*vst_rx00
+let hyv = 0.05*vst_rx00
+alterparam vth = $&vthv
+alterparam hy = $&hyv
+reset
+tran 5n 109.4u 0 5n
+wrdata a2_rx00.txt v(out) v(filt)
+
+echo "=== rx01: k=0.3 Vpk=2.5 noise=0 fase=0 ==="
+alterparam Vpk=2.5
+alterparam nz=0
+alterparam ph=0
+reset
+tran 5n 9.5u 0 5n
+meas tran vst_rx01 AVG v(filt) from=8u to=9.5u
+let vthv = 0.3*vst_rx01
+let hyv = 0.05*vst_rx01
+alterparam vth = $&vthv
+alterparam hy = $&hyv
+reset
+tran 5n 109.4u 0 5n
+wrdata a2_rx01.txt v(out) v(filt)
+
+echo "=== rx02: k=0.7 Vpk=2.5 noise=0 fase=0 ==="
+alterparam Vpk=2.5
+alterparam nz=0
+alterparam ph=0
+reset
+tran 5n 9.5u 0 5n
+meas tran vst_rx02 AVG v(filt) from=8u to=9.5u
+let vthv = 0.7*vst_rx02
+let hyv = 0.05*vst_rx02
+alterparam vth = $&vthv
+alterparam hy = $&hyv
+reset
+tran 5n 109.4u 0 5n
+wrdata a2_rx02.txt v(out) v(filt)
+
+echo "=== rx03: k=0.5 Vpk=2.5 noise=0.066 fase=0 ==="
+alterparam Vpk=2.5
+alterparam nz=0.066
+alterparam ph=0
+reset
+tran 5n 9.5u 0 5n
+meas tran vst_rx03 AVG v(filt) from=8u to=9.5u
+let vthv = 0.5*vst_rx03
+let hyv = 0.05*vst_rx03
+alterparam vth = $&vthv
+alterparam hy = $&hyv
+reset
+tran 5n 109.4u 0 5n
+wrdata a2_rx03.txt v(out) v(filt)
+
+echo "=== rx04: k=0.5 Vpk=2.5 noise=0.33 fase=0 ==="
+alterparam Vpk=2.5
+alterparam nz=0.33
+alterparam ph=0
+reset
+tran 5n 9.5u 0 5n
+meas tran vst_rx04 AVG v(filt) from=8u to=9.5u
+let vthv = 0.5*vst_rx04
+let hyv = 0.05*vst_rx04
+alterparam vth = $&vthv
+alterparam hy = $&hyv
+reset
+tran 5n 109.4u 0 5n
+wrdata a2_rx04.txt v(out) v(filt)
+
+echo "=== rx05: k=0.5 Vpk=2.5 noise=0 fase=1.5708 ==="
+alterparam Vpk=2.5
+alterparam nz=0
+alterparam ph=1.5708
+reset
+tran 5n 9.5u 0 5n
+meas tran vst_rx05 AVG v(filt) from=8u to=9.5u
+let vthv = 0.5*vst_rx05
+let hyv = 0.05*vst_rx05
+alterparam vth = $&vthv
+alterparam hy = $&hyv
+reset
+tran 5n 109.4u 0 5n
+wrdata a2_rx05.txt v(out) v(filt)
+
+echo "=== rx06: k=0.5 Vpk=2.5 noise=0 fase=3.14159 ==="
+alterparam Vpk=2.5
+alterparam nz=0
+alterparam ph=3.14159
+reset
+tran 5n 9.5u 0 5n
+meas tran vst_rx06 AVG v(filt) from=8u to=9.5u
+let vthv = 0.5*vst_rx06
+let hyv = 0.05*vst_rx06
+alterparam vth = $&vthv
+alterparam hy = $&hyv
+reset
+tran 5n 109.4u 0 5n
+wrdata a2_rx06.txt v(out) v(filt)
+
+echo "=== rx07: k=0.5 Vpk=0.2 noise=0 fase=0 ==="
+alterparam Vpk=0.2
+alterparam nz=0
+alterparam ph=0
+reset
+tran 5n 9.5u 0 5n
+meas tran vst_rx07 AVG v(filt) from=8u to=9.5u
+let vthv = 0.5*vst_rx07
+let hyv = 0.05*vst_rx07
+alterparam vth = $&vthv
+alterparam hy = $&hyv
+reset
+tran 5n 109.4u 0 5n
+wrdata a2_rx07.txt v(out) v(filt)
+
+echo "=== rx08: k=0.5 Vpk=12.7 noise=0 fase=0 ==="
+alterparam Vpk=12.7
+alterparam nz=0
+alterparam ph=0
+reset
+tran 5n 9.5u 0 5n
+meas tran vst_rx08 AVG v(filt) from=8u to=9.5u
+let vthv = 0.5*vst_rx08
+let hyv = 0.05*vst_rx08
+alterparam vth = $&vthv
+alterparam hy = $&hyv
+reset
+tran 5n 109.4u 0 5n
+wrdata a2_rx08.txt v(out) v(filt)
+quit
+.endc
+.end

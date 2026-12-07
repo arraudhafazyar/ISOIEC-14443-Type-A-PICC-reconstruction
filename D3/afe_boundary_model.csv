@@ -1,0 +1,12 @@
+item,tahap,nilai,sumber,status
+BUDGET,"antena (tau = Q/(pi*fc), Q 15)",352 ns tau; 244 ns sampai 50%,A1-D2,MODEL
+BUDGET,RX analog: akhir pause -> edge naik rx_pause_n,110.6 ns,afe_rx_model,MODEL
+BUDGET,RX analog: awal pause -> edge turun rx_pause_n,373 ns,afe_rx_results.csv RX-00,MODEL
+BUDGET,sinkronisasi RTL (2 FF),147.5 ns,ASUMSI desain RTL,ASUMSI
+BUDGET,gerbang AND + FET,15.0 ns,ASUMSI,ASUMSI
+BUDGET,TOTAL tambahan FDT (tanpa kompensasi),517.2 ns,jumlah,MODEL
+BUDGET,kompensasi RTL yang diusulkan,7 siklus = 516 ns,d3_run T01,USULAN
+F-B1,polaritas RX terbalik di sambungan comparator -> FPGA,percakapan GAGAL,RTL RX: lebar pause tidak sah (98 siklus) (simbol #0),MODEL
+F-B2,"detuning C+20%, medan sedang",percakapan LULUS,-,MODEL
+F-B3,"detuning C+20%, medan lemah",percakapan LULUS,-,MODEL
+F-B4,level: pull-up comparator ke 5 V (bukan 3.3 V),HIGH = 5.0 V > batas pin 3.6 V (ASUMSI LVCMOS33),"cek IO (bukan decoder: data tetap benar, pin rusak pelan-pelan)",TERTANGKAP oleh cek IO

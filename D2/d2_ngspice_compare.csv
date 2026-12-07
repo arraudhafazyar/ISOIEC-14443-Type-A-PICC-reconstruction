@@ -1,0 +1,30 @@
+card,case,metric,ngspice,python,beda
+A2,rx00,lebar pause (us),2.245,2.256,-0.011
+A2,rx00,delay edge turun (ns),386.7,372.9,13.8
+A2,rx01,lebar pause (us),2.028,2.046,-0.018
+A2,rx01,delay edge turun (ns),566.9,542.6,24.3
+A2,rx02,lebar pause (us),2.424,2.433,-0.009
+A2,rx02,delay edge turun (ns),258.4,251.3,7.1
+A2,rx03,lebar pause (us),2.247,2.255,-0.008
+A2,rx03,delay edge turun (ns),386.3,375.1,11.2
+A2,rx04,lebar pause (us),2.218,2.19,0.028
+A2,rx04,delay edge turun (ns),411.7,435.1,-23.4
+A2,rx05,lebar pause (us),2.24,2.241,-0.001
+A2,rx05,delay edge turun (ns),380.6,373.5,7.1
+A2,rx06,lebar pause (us),2.224,2.25,-0.026
+A2,rx06,delay edge turun (ns),380.7,373.5,7.2
+A2,rx07,lebar pause (us),2.583,2.629,-0.046
+A2,rx07,delay edge turun (ns),390.3,369.3,21.0
+A2,rx08,lebar pause (us),2.272,2.256,0.016
+A2,rx08,delay edge turun (ns),367.6,372.9,-5.3
+A2/A4,sel00,decode SELECT+CRC oleh oracle,PASS,PASS,-
+A3,tx00,gate maks saat reset (V),0.0,0 (tx00/tx02) atau 3.3 (tx03),-
+A3,tx00,kedalaman LOAD1 (%),35.4,38.7,-3.3
+A3,tx00,kedalaman LOAD2 (%),52.2,55.4,-3.1
+A3,tx00,kedalaman BOTH (%),61.8,64.5,-2.7
+A3,tx00,ayunan subcarrier (%),82.7,68.5,-
+A3,tx01,gate maks saat reset (V),0.0,0 (tx00/tx02) atau 3.3 (tx03),-
+A3,tx02,gate maks saat reset (V),0.0,0 (tx00/tx02) atau 3.3 (tx03),-
+A3,tx03,gate maks saat reset (V),3.3,0 (tx00/tx02) atau 3.3 (tx03),-
+A3,tx04,gate maks saat reset (V),0.0,0 (tx00/tx02) atau 3.3 (tx03),-
+A3,tx04,penurunan arus OFF akibat body diode (%),33.2,tidak dimodelkan,-

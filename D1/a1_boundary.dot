@@ -1,0 +1,38 @@
+digraph A1_boundary {
+  rankdir=LR;
+  nodesep=0.45; ranksep=0.5;
+  fontname="Inter";
+  node [shape=box, style="rounded,filled", fillcolor="white", fontname="Inter", fontsize=12, margin="0.16,0.1", color="#5F5E5A"];
+  edge [fontname="Inter", fontsize=10, color="#444441"];
+
+  reader [label="Reader (PCD)\nmedan 13.56 MHz", fillcolor="#F1EFE8"];
+
+  subgraph cluster_rf {
+    label="Zona analog / RF  (tegangan bisa tinggi)";
+    labeljust="l"; fontsize=12; style="rounded,filled"; fillcolor="#FAECE7"; color="#993C1D";
+    ant   [label="Antena\nL, Rs"];
+    match [label="Matching\nCtune + Cpar"];
+    lim   [label="Limiter /\nproteksi"];
+    env   [label="Envelope detector\n/ AFE  (A2)"];
+    sw    [label="Load switch\n(A3)"];
+    pll   [label="Pemulih carrier\n(PLL)"];
+  }
+
+  subgraph cluster_dig {
+    label="Zona digital  (hanya level logika)";
+    labeljust="l"; fontsize=12; style="rounded,filled"; fillcolor="#E1F5EE"; color="#0F6E56";
+    comp  [label="Comparator\nanalog → digital"];
+    rx    [label="Pin FPGA RX"];
+    tx    [label="Pin FPGA\nTX enable"];
+    clk   [label="Pin FPGA CLK"];
+  }
+
+  reader -> ant [label="medan magnet", style=dashed];
+  ant -> match -> lim -> env -> comp -> rx;
+  lim -> pll [label="13.56 MHz"];
+  pll -> clk [label="clock, tetap\nsaat pause"];
+  tx -> sw [label="default OFF\nsaat reset"];
+  sw -> ant [label="load modulation", constraint=false];
+
+  ant -> rx [label="DILARANG:\nRF langsung ke pin FPGA", color="#A32D2D", fontcolor="#A32D2D", style="dashed,bold", constraint=false, arrowhead=tee];
+}

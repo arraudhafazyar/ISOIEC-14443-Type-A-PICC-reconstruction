@@ -1,0 +1,673 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+=== rx00: k=0.5 Vpk=2.5 noise=0 fase=0 ===
+Reset re-loads circuit * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Circuit: * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+env                                          1
+in                                           0
+n1                                -1.65806e-24
+ant                               -1.65806e-24
+vcp                                        2.5
+vcn                                       -2.5
+antn                              -1.65806e-24
+det                                1.16853e-20
+buf                                1.16853e-20
+filt                               1.16853e-20
+out                                          0
+fb                                           0
+bcmp#branch                                  0
+bind#branch                       -3.89216e-25
+lcoil#branch                       3.89216e-25
+ebuf#branch                                  0
+vnz#branch                         3.89511e-25
+vcn#branch                         2.50248e-09
+vcp#branch                        -2.50248e-09
+venv#branch                                  0
+
+
+No. of Data Rows : 9464
+vst_rx00            =  2.54513e+00 from=  8.00000e-06 to=  9.50000e-06
+Reset re-loads circuit * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Circuit: * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+env                                          1
+in                                           0
+n1                                -1.65806e-24
+ant                               -1.65806e-24
+vcp                                        2.5
+vcn                                       -2.5
+antn                              -1.65806e-24
+det                                1.16853e-20
+buf                                1.16853e-20
+filt                               1.16853e-20
+out                                          0
+fb                                           0
+bcmp#branch                                  0
+bind#branch                       -3.89216e-25
+lcoil#branch                       3.89216e-25
+ebuf#branch                                  0
+vnz#branch                         3.89511e-25
+vcn#branch                         2.50248e-09
+vcp#branch                        -2.50248e-09
+venv#branch                                  0
+
+ Reference value :  1.44500e-05 Reference value :  4.03453e-05 Reference value :  6.59900e-05 Reference value :  9.18286e-05
+No. of Data Rows : 109447
+=== rx01: k=0.3 Vpk=2.5 noise=0 fase=0 ===
+Reset re-loads circuit * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Circuit: * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+env                                          1
+in                                           0
+n1                                -1.65806e-24
+ant                               -1.65806e-24
+vcp                                        2.5
+vcn                                       -2.5
+antn                              -1.65806e-24
+det                                1.16853e-20
+buf                                1.16853e-20
+filt                               1.16853e-20
+out                                          0
+fb                                           0
+bcmp#branch                                  0
+bind#branch                       -3.89216e-25
+lcoil#branch                       3.89216e-25
+ebuf#branch                                  0
+vnz#branch                         3.89511e-25
+vcn#branch                         2.50248e-09
+vcp#branch                        -2.50248e-09
+venv#branch                                  0
+
+ Reference value :  0.00000e+00
+No. of Data Rows : 9475
+vst_rx01            =  2.54513e+00 from=  8.00000e-06 to=  9.50000e-06
+Reset re-loads circuit * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Circuit: * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+env                                          1
+in                                           0
+n1                                -1.65806e-24
+ant                               -1.65806e-24
+vcp                                        2.5
+vcn                                       -2.5
+antn                              -1.65806e-24
+det                                1.16853e-20
+buf                                1.16853e-20
+filt                               1.16853e-20
+out                                          0
+fb                                           0
+bcmp#branch                                  0
+bind#branch                       -3.89216e-25
+lcoil#branch                       3.89216e-25
+ebuf#branch                                  0
+vnz#branch                         3.89511e-25
+vcn#branch                         2.50248e-09
+vcp#branch                        -2.50248e-09
+venv#branch                                  0
+
+ Reference value :  2.38029e-06 Reference value :  2.35036e-05 Reference value :  4.28421e-05 Reference value :  6.39750e-05 Reference value :  8.77235e-05
+No. of Data Rows : 109446
+=== rx02: k=0.7 Vpk=2.5 noise=0 fase=0 ===
+Reset re-loads circuit * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Circuit: * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+env                                          1
+in                                           0
+n1                                -1.65806e-24
+ant                               -1.65806e-24
+vcp                                        2.5
+vcn                                       -2.5
+antn                              -1.65806e-24
+det                                1.16853e-20
+buf                                1.16853e-20
+filt                               1.16853e-20
+out                                          0
+fb                                           0
+bcmp#branch                                  0
+bind#branch                       -3.89216e-25
+lcoil#branch                       3.89216e-25
+ebuf#branch                                  0
+vnz#branch                         3.89511e-25
+vcn#branch                         2.50248e-09
+vcp#branch                        -2.50248e-09
+venv#branch                                  0
+
+ Reference value :  0.00000e+00
+No. of Data Rows : 9468
+vst_rx02            =  2.54513e+00 from=  8.00000e-06 to=  9.50000e-06
+Reset re-loads circuit * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Circuit: * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+env                                          1
+in                                           0
+n1                                -1.65806e-24
+ant                               -1.65806e-24
+vcp                                        2.5
+vcn                                       -2.5
+antn                              -1.65806e-24
+det                                1.16853e-20
+buf                                1.16853e-20
+filt                               1.16853e-20
+out                                          0
+fb                                           0
+bcmp#branch                                  0
+bind#branch                       -3.89216e-25
+lcoil#branch                       3.89216e-25
+ebuf#branch                                  0
+vnz#branch                         3.89511e-25
+vcn#branch                         2.50248e-09
+vcp#branch                        -2.50248e-09
+venv#branch                                  0
+
+ Reference value :  1.37359e-05 Reference value :  3.76859e-05 Reference value :  5.65621e-05 Reference value :  7.90700e-05 Reference value :  1.02505e-04
+No. of Data Rows : 109472
+=== rx03: k=0.5 Vpk=2.5 noise=0.066 fase=0 ===
+Reset re-loads circuit * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Circuit: * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+env                                          1
+in                                           0
+n1                                -1.65806e-24
+ant                               -1.65806e-24
+vcp                                        2.5
+vcn                                       -2.5
+antn                              -1.65806e-24
+det                                1.16853e-20
+buf                                1.16853e-20
+filt                               1.16853e-20
+out                                          0
+fb                                           0
+bcmp#branch                                  0
+bind#branch                       -3.89216e-25
+lcoil#branch                       3.89216e-25
+ebuf#branch                                  0
+vnz#branch                         3.89511e-25
+vcn#branch                         2.50248e-09
+vcp#branch                        -2.50248e-09
+venv#branch                                  0
+
+ Reference value :  2.79706e-06
+No. of Data Rows : 9479
+vst_rx03            =  2.57082e+00 from=  8.00000e-06 to=  9.50000e-06
+Reset re-loads circuit * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Circuit: * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+env                                          1
+in                                           0
+n1                                -1.65806e-24
+ant                               -1.65806e-24
+vcp                                        2.5
+vcn                                       -2.5
+antn                              -1.65806e-24
+det                                1.16853e-20
+buf                                1.16853e-20
+filt                               1.16853e-20
+out                                          0
+fb                                           0
+bcmp#branch                                  0
+bind#branch                       -3.89216e-25
+lcoil#branch                       3.89216e-25
+ebuf#branch                                  0
+vnz#branch                         3.89511e-25
+vcn#branch                         2.50248e-09
+vcp#branch                        -2.50248e-09
+venv#branch                                  0
+
+ Reference value :  1.02559e-05 Reference value :  3.32935e-05 Reference value :  5.26100e-05 Reference value :  7.16921e-05 Reference value :  9.33403e-05
+No. of Data Rows : 109499
+=== rx04: k=0.5 Vpk=2.5 noise=0.33 fase=0 ===
+Reset re-loads circuit * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Circuit: * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+env                                          1
+in                                           0
+n1                                -1.65806e-24
+ant                               -1.65806e-24
+vcp                                        2.5
+vcn                                       -2.5
+antn                              -1.65806e-24
+det                                1.16853e-20
+buf                                1.16853e-20
+filt                               1.16853e-20
+out                                          0
+fb                                           0
+bcmp#branch                                  0
+bind#branch                       -3.89216e-25
+lcoil#branch                       3.89216e-25
+ebuf#branch                                  0
+vnz#branch                         3.89511e-25
+vcn#branch                         2.50248e-09
+vcp#branch                        -2.50248e-09
+venv#branch                                  0
+
+ Reference value :  1.24703e-06
+No. of Data Rows : 9492
+vst_rx04            =  2.81350e+00 from=  8.00000e-06 to=  9.50000e-06
+Reset re-loads circuit * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Circuit: * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+env                                          1
+in                                           0
+n1                                -1.65806e-24
+ant                               -1.65806e-24
+vcp                                        2.5
+vcn                                       -2.5
+antn                              -1.65806e-24
+det                                1.16853e-20
+buf                                1.16853e-20
+filt                               1.16853e-20
+out                                          0
+fb                                           0
+bcmp#branch                                  0
+bind#branch                       -3.89216e-25
+lcoil#branch                       3.89216e-25
+ebuf#branch                                  0
+vnz#branch                         3.89511e-25
+vcn#branch                         2.50248e-09
+vcp#branch                        -2.50248e-09
+venv#branch                                  0
+
+ Reference value :  1.22653e-05 Reference value :  3.13735e-05 Reference value :  5.45235e-05 Reference value :  7.91609e-05 Reference value :  1.04036e-04
+No. of Data Rows : 109555
+=== rx05: k=0.5 Vpk=2.5 noise=0 fase=1.5708 ===
+Reset re-loads circuit * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Circuit: * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+env                                          1
+in                                         2.5
+n1                                     2.49782
+ant                                    2.49782
+vcp                                        2.5
+vcn                                       -2.5
+antn                                   2.49782
+det                                    2.03024
+buf                                    2.03024
+filt                                   2.03024
+out                                        3.3
+fb                                         3.3
+bcmp#branch                                  0
+bind#branch                       -0.000512129
+lcoil#branch                       0.000512129
+ebuf#branch                                  0
+vnz#branch                         6.76747e-05
+vcn#branch                           2.505e-09
+vcp#branch                         -1.1445e-10
+venv#branch                                  0
+
+
+No. of Data Rows : 9473
+vst_rx05            =  2.54944e+00 from=  8.00000e-06 to=  9.50000e-06
+Reset re-loads circuit * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Circuit: * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+env                                          1
+in                                         2.5
+n1                                     2.49782
+ant                                    2.49782
+vcp                                        2.5
+vcn                                       -2.5
+antn                                   2.49782
+det                                    2.03024
+buf                                    2.03024
+filt                                   2.03024
+out                                        3.3
+fb                                         3.3
+bcmp#branch                                  0
+bind#branch                       -0.000512129
+lcoil#branch                       0.000512129
+ebuf#branch                                  0
+vnz#branch                         6.76747e-05
+vcn#branch                           2.505e-09
+vcp#branch                         -1.1445e-10
+venv#branch                                  0
+
+ Reference value :  2.16527e-06 Reference value :  2.68759e-05 Reference value :  5.24672e-05 Reference value :  7.78100e-05 Reference value :  1.03275e-04
+No. of Data Rows : 109544
+=== rx06: k=0.5 Vpk=2.5 noise=0 fase=3.14159 ===
+Reset re-loads circuit * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Circuit: * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+env                                          1
+in                                 6.63397e-06
+n1                                 6.62895e-06
+ant                                6.62895e-06
+vcp                                        2.5
+vcn                                       -2.5
+antn                               6.62895e-06
+det                                2.01735e-08
+buf                                2.01735e-08
+filt                               2.01735e-08
+out                                          0
+fb                                           0
+bcmp#branch                                  0
+bind#branch                        -1.1802e-09
+lcoil#branch                        1.1802e-09
+ebuf#branch                                  0
+vnz#branch                         6.72449e-13
+vcn#branch                         2.50248e-09
+vcp#branch                        -2.50248e-09
+venv#branch                                  0
+
+
+No. of Data Rows : 9494
+vst_rx06            =  2.55425e+00 from=  8.00000e-06 to=  9.50000e-06
+Reset re-loads circuit * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Circuit: * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+env                                          1
+in                                 6.63397e-06
+n1                                 6.62895e-06
+ant                                6.62895e-06
+vcp                                        2.5
+vcn                                       -2.5
+antn                               6.62895e-06
+det                                2.01735e-08
+buf                                2.01735e-08
+filt                               2.01735e-08
+out                                          0
+fb                                           0
+bcmp#branch                                  0
+bind#branch                        -1.1802e-09
+lcoil#branch                        1.1802e-09
+ebuf#branch                                  0
+vnz#branch                         6.72449e-13
+vcn#branch                         2.50248e-09
+vcp#branch                        -2.50248e-09
+venv#branch                                  0
+
+ Reference value :  2.05853e-06 Reference value :  2.69236e-05 Reference value :  5.18475e-05 Reference value :  7.74003e-05 Reference value :  9.84400e-05
+No. of Data Rows : 109522
+=== rx07: k=0.5 Vpk=0.2 noise=0 fase=0 ===
+Reset re-loads circuit * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Circuit: * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+env                                          1
+in                                           0
+n1                                -1.65806e-24
+ant                               -1.65806e-24
+vcp                                        2.5
+vcn                                       -2.5
+antn                              -1.65806e-24
+det                                1.16853e-20
+buf                                1.16853e-20
+filt                               1.16853e-20
+out                                          0
+fb                                           0
+bcmp#branch                                  0
+bind#branch                       -3.89216e-25
+lcoil#branch                       3.89216e-25
+ebuf#branch                                  0
+vnz#branch                         3.89511e-25
+vcn#branch                         2.50248e-09
+vcp#branch                        -2.50248e-09
+venv#branch                                  0
+
+ Reference value :  3.82088e-06
+No. of Data Rows : 9521
+vst_rx07            =  2.23440e+00 from=  8.00000e-06 to=  9.50000e-06
+Reset re-loads circuit * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Circuit: * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+env                                          1
+in                                           0
+n1                                -1.65806e-24
+ant                               -1.65806e-24
+vcp                                        2.5
+vcn                                       -2.5
+antn                              -1.65806e-24
+det                                1.16853e-20
+buf                                1.16853e-20
+filt                               1.16853e-20
+out                                          0
+fb                                           0
+bcmp#branch                                  0
+bind#branch                       -3.89216e-25
+lcoil#branch                       3.89216e-25
+ebuf#branch                                  0
+vnz#branch                         3.89511e-25
+vcn#branch                         2.50248e-09
+vcp#branch                        -2.50248e-09
+venv#branch                                  0
+
+ Reference value :  1.90750e-05 Reference value :  4.41409e-05 Reference value :  6.38535e-05 Reference value :  8.23753e-05 Reference value :  9.69909e-05
+No. of Data Rows : 109827
+=== rx08: k=0.5 Vpk=12.7 noise=0 fase=0 ===
+Reset re-loads circuit * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Circuit: * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+env                                          1
+in                                           0
+n1                                -1.65806e-24
+ant                               -1.65806e-24
+vcp                                        2.5
+vcn                                       -2.5
+antn                              -1.65806e-24
+det                                1.16853e-20
+buf                                1.16853e-20
+filt                               1.16853e-20
+out                                          0
+fb                                           0
+bcmp#branch                                  0
+bind#branch                       -3.89216e-25
+lcoil#branch                       3.89216e-25
+ebuf#branch                                  0
+vnz#branch                         3.89511e-25
+vcn#branch                         2.50248e-09
+vcp#branch                        -2.50248e-09
+venv#branch                                  0
+
+ Reference value :  3.01795e-06
+No. of Data Rows : 9614
+vst_rx08            =  2.68395e+00 from=  8.00000e-06 to=  9.50000e-06
+Reset re-loads circuit * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Circuit: * a2_rx_chain.cir - a2-d2 rantai rx di ngspice (model, tanpa hardware)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+env                                          1
+in                                           0
+n1                                -1.65806e-24
+ant                               -1.65806e-24
+vcp                                        2.5
+vcn                                       -2.5
+antn                              -1.65806e-24
+det                                1.16853e-20
+buf                                1.16853e-20
+filt                               1.16853e-20
+out                                          0
+fb                                           0
+bcmp#branch                                  0
+bind#branch                       -3.89216e-25
+lcoil#branch                       3.89216e-25
+ebuf#branch                                  0
+vnz#branch                         3.89511e-25
+vcn#branch                         2.50248e-09
+vcp#branch                        -2.50248e-09
+venv#branch                                  0
+
+ Reference value :  1.58535e-05 Reference value :  3.96472e-05 Reference value :  5.92509e-05 Reference value :  8.13053e-05 Reference value :  1.03075e-04
+No. of Data Rows : 110536
+ngspice-47 done

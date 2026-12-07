@@ -1,0 +1,58 @@
+case_id,variabel,frame,pause_hilang,edge_palsu,status_rtl_rx,simbol_salah_pertama,frame_rx_ok,balasan_terbaca_reader,first_divergence,percakapan_lulus,tier
+S00,baseline,REQA,0,0,ok,-,True,True,-,True,MODEL
+S00,baseline,ANTICOLL,0,0,ok,-,True,True,-,True,MODEL
+S00,baseline,SELECT,0,0,ok,-,True,True,-,True,MODEL
+S01,threshold 0.3,REQA,0,0,ok,-,True,True,-,True,MODEL
+S01,threshold 0.3,ANTICOLL,0,0,ok,-,True,True,-,True,MODEL
+S01,threshold 0.3,SELECT,0,0,ok,-,True,True,-,True,MODEL
+S02,threshold 0.7,REQA,0,0,ok,-,True,True,-,True,MODEL
+S02,threshold 0.7,ANTICOLL,0,0,ok,-,True,True,-,True,MODEL
+S02,threshold 0.7,SELECT,0,0,ok,-,True,True,-,True,MODEL
+S03,threshold 0.15 (ekstrem),REQA,0,0,ok,-,True,True,-,True,MODEL
+S03,threshold 0.15 (ekstrem),ANTICOLL,0,0,ok,-,True,True,-,True,MODEL
+S03,threshold 0.15 (ekstrem),SELECT,0,0,ok,-,True,True,-,True,MODEL
+S04,threshold 0.85 (ekstrem),REQA,0,0,ok,-,True,True,-,True,MODEL
+S04,threshold 0.85 (ekstrem),ANTICOLL,0,0,ok,-,True,True,-,True,MODEL
+S04,threshold 0.85 (ekstrem),SELECT,0,0,ok,-,True,True,-,True,MODEL
+S05,noise 2%,REQA,0,0,ok,-,True,True,-,True,MODEL
+S05,noise 2%,ANTICOLL,0,0,ok,-,True,True,-,True,MODEL
+S05,noise 2%,SELECT,0,0,ok,-,True,True,-,True,MODEL
+S06,noise 10%,REQA,0,0,ok,-,True,True,-,True,MODEL
+S06,noise 10%,ANTICOLL,0,0,ok,-,True,True,-,True,MODEL
+S06,noise 10%,SELECT,0,0,ok,-,True,True,-,True,MODEL
+S07,noise 20%,REQA,0,0,ok,-,True,True,-,True,MODEL
+S07,noise 20%,ANTICOLL,0,0,ok,-,True,True,-,True,MODEL
+S07,noise 20%,SELECT,0,0,ok,-,True,True,-,True,MODEL
+S08,noise 30%,REQA,0,8,lebar pause tidak sah (2 siklus),0,False,False,analog: edge di TP4 hilang/palsu,False,MODEL
+S08,noise 30%,ANTICOLL,0,15,lebar pause tidak sah (2 siklus),0,False,False,analog: edge di TP4 hilang/palsu,False,MODEL
+S08,noise 30%,SELECT,1,65,lebar pause tidak sah (2 siklus),0,False,False,analog: edge di TP4 hilang/palsu,False,MODEL
+S09,fase 90,REQA,0,0,ok,-,True,True,-,True,MODEL
+S09,fase 90,ANTICOLL,0,0,ok,-,True,True,-,True,MODEL
+S09,fase 90,SELECT,0,0,ok,-,True,True,-,True,MODEL
+S10,fase 180,REQA,0,0,ok,-,True,True,-,True,MODEL
+S10,fase 180,ANTICOLL,0,0,ok,-,True,True,-,True,MODEL
+S10,fase 180,SELECT,0,0,ok,-,True,True,-,True,MODEL
+S11,medan lemah 0.2 V (tanpa clipping),REQA,0,0,ok,-,True,True,-,True,MODEL
+S11,medan lemah 0.2 V (tanpa clipping),ANTICOLL,0,0,ok,-,True,True,-,True,MODEL
+S11,medan lemah 0.2 V (tanpa clipping),SELECT,0,0,ok,-,True,True,-,True,MODEL
+S12,medan kuat 12.7 V (clipping),REQA,0,0,ok,-,True,True,-,True,MODEL
+S12,medan kuat 12.7 V (clipping),ANTICOLL,0,0,ok,-,True,True,-,True,MODEL
+S12,medan kuat 12.7 V (clipping),SELECT,0,0,ok,-,True,True,-,True,MODEL
+S13,jitter reader 50 ns,REQA,0,0,ok,-,True,True,-,True,MODEL
+S13,jitter reader 50 ns,ANTICOLL,0,0,ok,-,True,True,-,True,MODEL
+S13,jitter reader 50 ns,SELECT,0,0,ok,-,True,True,-,True,MODEL
+S14,jitter reader 200 ns,REQA,0,0,ok,-,True,True,-,True,MODEL
+S14,jitter reader 200 ns,ANTICOLL,0,0,ok,-,True,True,-,True,MODEL
+S14,jitter reader 200 ns,SELECT,0,0,ok,-,True,True,-,True,MODEL
+S15,jitter reader 500 ns,REQA,0,0,ok,-,True,True,-,True,MODEL
+S15,jitter reader 500 ns,ANTICOLL,0,0,ok,-,True,True,-,True,MODEL
+S15,jitter reader 500 ns,SELECT,0,0,ok,-,True,True,-,True,MODEL
+S16,"detuning C+20%, medan sedang",REQA,0,0,ok,-,True,True,-,True,MODEL
+S16,"detuning C+20%, medan sedang",ANTICOLL,0,0,ok,-,True,True,-,True,MODEL
+S16,"detuning C+20%, medan sedang",SELECT,0,0,ok,-,True,True,-,True,MODEL
+S17,"detuning C+20%, medan lemah",REQA,0,0,ok,-,True,True,-,True,MODEL
+S17,"detuning C+20%, medan lemah",ANTICOLL,0,0,ok,-,True,True,-,True,MODEL
+S17,"detuning C+20%, medan lemah",SELECT,0,0,ok,-,True,True,-,True,MODEL
+S18,polaritas RX terbalik di RTL,REQA,0,0,lebar pause tidak sah (98 siklus),0,False,False,RTL RX: lebar pause tidak sah (98 siklus) (simbol #0),False,MODEL
+S18,polaritas RX terbalik di RTL,ANTICOLL,0,0,lebar pause tidak sah (162 siklus),0,False,False,RTL RX: lebar pause tidak sah (162 siklus) (simbol #0),False,MODEL
+S18,polaritas RX terbalik di RTL,SELECT,0,0,lebar pause tidak sah (162 siklus),0,False,False,RTL RX: lebar pause tidak sah (162 siklus) (simbol #0),False,MODEL
